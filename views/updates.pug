@@ -1,0 +1,28 @@
+doctype html
+html
+    head
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Adicionar Desfile da Mangueira
+        a(href='/') Voltar para a homepage
+        br
+        br
+        form(method='POST', action='/update-cobj')
+            label(for='name') Nome do Enredo:
+            br
+            input(type='text', id='name', name='name', required)
+            br
+            br
+            label(for='ano') Ano do Desfile:
+            br
+            input(type='number', id='ano', name='ano', required)
+            br
+            br
+            label(for='colocacao') Colocação:
+            br
+            input(type='number', id='colocacao', name='colocacao', required)
+            br
+            br
+            button(type='submit') Adicionar Desfile

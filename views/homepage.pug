@@ -1,0 +1,20 @@
+doctype html
+html
+    head
+        title= title
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Desfiles da Mangueira
+        a(href="/update-cobj") Adicionar a esta tabela
+        table
+            thead
+                tr
+                    th Nome do Enredo
+                    th Ano
+                    th Colocação
+            tbody
+                each desfile in data
+                    tr
+                        td #{desfile.properties.nome_do_enredo}
+                        td #{desfile.properties.ano_do_desfile}
+                        td #{desfile.properties.coloca__o}
